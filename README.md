@@ -121,7 +121,8 @@ Creator and developer of proprietary AI solutions for automation and data protec
 
 | Project | Description |
 |---------|-------------|
-| [**Kodinn Agent**](https://github.com/francescopaolopassaro/kodinn-agent) | Multi-agent, multi-provider, multi-role AI orchestrator (local/cloud) with autonomous context management, hardware monitoring and custom connectors |
+| [**Kodinn Agent**](https://github.com/francescopaolopassaro/kodinn-agent) FreeWare | Multi-agent, multi-provider, multi-role AI orchestrator (local/cloud) with autonomous context management, hardware monitoring and custom connectors |
+| [**Stabia Agent**](https://github.com/francescopaolopassaro/stabia) Opensource fork of Kodinn | Multi-agent, multi-provider, multi-role AI orchestrator (local/cloud) with autonomous context management, hardware monitoring and custom connectors | Made with Kodinn & Rust!
 | [**DesireeIA**](https://github.com/francescopaolopassaro/DesireeIA) | A local large language model inference engine : a native C++17 core exposed through a stable C ABI, with an idiomatic .NET/Python wrapper on top.  |
 | [**Stilo Office**](https://github.com/francescopaolopassaro/Stilo.Office) |  Free Office for Linux/Windows/MacOSX - Writer, Calc, Presentation, PDF and Reports together in one app. It will be free, it will open your Image,DOCX, XLSX, PPTX and PDF files |
 | [**Synthelion**](https://github.com/francescopaolopassaro/Synthelion) | Prompt-compression engine that runs before any AI model — cutting token usage by up to 70%, reducing API costs and speeding up responses. Works with Claude Code, OpenAI, LangChain, OpenCode, Cursor. 50+ languages, no AI model required, zero configuration |
