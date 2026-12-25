@@ -132,7 +132,7 @@ Creator and developer of proprietary AI solutions for automation and data protec
 | [**Caveman.PrivacyGuard**](https://github.com/francescopaolopassaro/Caveman.PrivacyGuard) | Privacy-first AI that runs entirely on-device — combining on-device inference, encrypted storage and configurable access controls so users keep full ownership of their data (GDPR / AI Act) |
 
 <br/>
-<img src="./demo.gif?v=4" alt="Stabia Demo" width="100%" />
+<img src="./demo.gif?v=5" alt="Stabia Demo" width="100%" />
 <br/>
 
 ## ▌ BLAZOR COMPONENTS (FREE FOR DEV)  
